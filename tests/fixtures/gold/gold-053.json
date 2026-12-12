@@ -1,0 +1,14 @@
+{
+  "basis": "spec.md §5 closure_dimensions",
+  "case_id": "phi-clean-2",
+  "confidence": "official",
+  "expect": {
+    "contains_phi": false
+  },
+  "input": {
+    "text": "缺什么：知情同意缺项。怎么改：重新告知。限期：本周。"
+  },
+  "kind": "product_negative",
+  "negative": true,
+  "source": "tests/fixtures/domain_rule_excerpt.md"
+}

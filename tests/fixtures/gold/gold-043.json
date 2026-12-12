@@ -1,0 +1,16 @@
+{
+  "basis": "domain/rules/医保违规负面清单.md §3.5 过度诊疗 / 过度检查",
+  "case_id": "rule-3.5",
+  "confidence": "official",
+  "expect": {
+    "basis_present": true,
+    "clause_code": "DOM-3-5"
+  },
+  "input": {
+    "section": "3.5",
+    "title": "过度诊疗 / 过度检查"
+  },
+  "kind": "rule_basis",
+  "negative": false,
+  "source": "tests/fixtures/domain_rule_excerpt.md"
+}

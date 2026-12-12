@@ -1,0 +1,16 @@
+{
+  "basis": "负面清单 §3.6 虚构医药服务项目常见表现",
+  "case_id": "fraud-007",
+  "confidence": "official",
+  "expect": {
+    "依据条": "条例第40条第3项（骗保）",
+    "判定": "费用清单记录与医嘱或实际使用情况不符",
+    "违规": "虚构医药服务项目"
+  },
+  "input": {
+    "场景": "费用清单记录 CT 检查 3 次，医嘱记录无 CT，检查执行记录无 CT"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/fraud_review_cases.json"
+}

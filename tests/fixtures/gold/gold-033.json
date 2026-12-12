@@ -1,0 +1,20 @@
+{
+  "basis": "结算清单质控硬校验 §4",
+  "case_id": "qc-003",
+  "confidence": "official",
+  "expect": {
+    "原因": "离院方式为 2（转院）时拟接收机构名称与代码必有值",
+    "校验": "离院方式联动",
+    "通过": false
+  },
+  "input": {
+    "主要手术操作": "腹腔镜下阑尾切除术",
+    "主要诊断": "急性阑尾炎",
+    "拟接收机构代码": "空",
+    "拟接收机构名称": "空",
+    "离院方式": "2"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/settlement_qc_cases.json"
+}

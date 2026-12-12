@@ -1,0 +1,21 @@
+{
+  "basis": "26 个 MDC 表；CC 影响细分档不影响 MDC",
+  "case_id": "drg-010",
+  "confidence": "official",
+  "expect": {
+    "MDC": "MDCH",
+    "理由": "肝胆胰系统 + 手术；高血压为一般 CC 不改变大类",
+    "类型": "外科"
+  },
+  "input": {
+    "主要操作": "腹腔镜胆囊切除术",
+    "主诊断": "胆囊结石伴慢性胆囊炎",
+    "其他诊断": [
+      "高血压"
+    ],
+    "年龄": 52
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/drg_mdc_cases.json"
+}

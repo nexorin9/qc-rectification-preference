@@ -1,0 +1,14 @@
+{
+  "basis": "spec.md §5 closure_dimensions",
+  "case_id": "phi-hit-3",
+  "confidence": "official",
+  "expect": {
+    "contains_phi": true
+  },
+  "input": {
+    "text": "身份证 110101199001011234 缺项"
+  },
+  "kind": "product_negative",
+  "negative": true,
+  "source": "tests/fixtures/domain_rule_excerpt.md"
+}

@@ -1,0 +1,17 @@
+{
+  "basis": "domain/dictionaries/医保编码规则_ICD与药品.md §1（医保发〔2019〕55号）",
+  "case_id": "qc-005",
+  "confidence": "official",
+  "expect": {
+    "原因": "1 字母+2 数字类目 + 亚目 + 延拓码共 6 位结构合规",
+    "校验": "ICD-10 医保版结构",
+    "通过": true
+  },
+  "input": {
+    "代码格式": "3位类目+1位亚目+2位延拓码",
+    "诊断代码": "A09.9"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/settlement_qc_cases.json"
+}

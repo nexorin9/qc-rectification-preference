@@ -1,0 +1,17 @@
+{
+  "basis": "特殊药品处方量限 §3",
+  "case_id": "rx-001",
+  "confidence": "official",
+  "expect": {
+    "拦截": true,
+    "规则": "门(急)诊一般患者麻醉药品注射剂每张处方为1次常用量，3日量超限"
+  },
+  "input": {
+    "处方类型": "门诊一般患者",
+    "开具量": "3日量",
+    "药品类别": "麻醉药品注射剂"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/prescription_review_cases.json"
+}

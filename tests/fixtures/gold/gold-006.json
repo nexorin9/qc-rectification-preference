@@ -1,0 +1,17 @@
+{
+  "basis": "先期分组：HIV → MDCY",
+  "case_id": "drg-006",
+  "confidence": "official",
+  "expect": {
+    "MDC": "MDCY",
+    "理由": "主要诊断或其他诊断为 HIV 先期分组",
+    "类型": "先期分组"
+  },
+  "input": {
+    "主要操作": null,
+    "主诊断": "HIV 感染伴发热"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/drg_mdc_cases.json"
+}

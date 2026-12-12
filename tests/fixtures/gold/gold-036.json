@@ -1,0 +1,17 @@
+{
+  "basis": "结算清单填报硬规则 §3-2",
+  "case_id": "qc-006",
+  "confidence": "official",
+  "expect": {
+    "原因": "填写疾病诊断、手术及操作项目时应当同时填写名称及代码",
+    "校验": "名称与代码同时填报",
+    "通过": false
+  },
+  "input": {
+    "填报要求": "仅填代码不填名称",
+    "诊断代码": "J45"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/settlement_qc_cases.json"
+}

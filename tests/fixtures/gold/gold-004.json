@@ -1,0 +1,18 @@
+{
+  "basis": "先期分组：呼吸机 >96h → MDCA",
+  "case_id": "drg-004",
+  "confidence": "official",
+  "expect": {
+    "MDC": "MDCA",
+    "理由": "呼吸机使用超过 96 小时先期分组，即使主诊断属呼吸系统",
+    "类型": "先期分组"
+  },
+  "input": {
+    "主要操作": "气管插管",
+    "主诊断": "慢性阻塞性肺病急性加重",
+    "呼吸机使用": "超96小时"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/drg_mdc_cases.json"
+}

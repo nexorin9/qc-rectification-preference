@@ -1,0 +1,17 @@
+{
+  "basis": "适宜性审核七项 §1-3",
+  "case_id": "rx-005",
+  "confidence": "official",
+  "expect": {
+    "拦截": true,
+    "规则": "适宜性审核第5项：重复给药现象"
+  },
+  "input": {
+    "同一患者": true,
+    "处方1": "氨氯地平 5mg qd（今日）",
+    "处方2": "氨氯地平 5mg qd（同日另开）"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/prescription_review_cases.json"
+}

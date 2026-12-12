@@ -1,0 +1,16 @@
+{
+  "basis": "domain/rules/医保违规负面清单.md §3.3 重复收费 / 超标准收费 / 分解项目收费",
+  "case_id": "rule-3.3",
+  "confidence": "official",
+  "expect": {
+    "basis_present": true,
+    "clause_code": "DOM-3-3"
+  },
+  "input": {
+    "section": "3.3",
+    "title": "重复收费 / 超标准收费 / 分解项目收费"
+  },
+  "kind": "rule_basis",
+  "negative": false,
+  "source": "tests/fixtures/domain_rule_excerpt.md"
+}

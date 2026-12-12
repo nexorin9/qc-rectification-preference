@@ -1,0 +1,16 @@
+{
+  "basis": "domain/rules/医保违规负面清单.md §3.1 分解住院（视为分解住院的情形）",
+  "case_id": "rule-3.1",
+  "confidence": "official",
+  "expect": {
+    "basis_present": true,
+    "clause_code": "DOM-3-1"
+  },
+  "input": {
+    "section": "3.1",
+    "title": "分解住院（视为分解住院的情形）"
+  },
+  "kind": "rule_basis",
+  "negative": false,
+  "source": "tests/fixtures/domain_rule_excerpt.md"
+}

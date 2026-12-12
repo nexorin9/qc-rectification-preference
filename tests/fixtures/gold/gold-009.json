@@ -1,0 +1,18 @@
+{
+  "basis": "26 个 MDC 表",
+  "case_id": "drg-009",
+  "confidence": "official",
+  "expect": {
+    "MDC": "MDCK",
+    "理由": "内分泌、营养、代谢疾病，无操作入内科组",
+    "类型": "内科"
+  },
+  "input": {
+    "主要操作": null,
+    "主诊断": "2型糖尿病",
+    "年龄": 60
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/drg_mdc_cases.json"
+}

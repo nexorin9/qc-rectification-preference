@@ -1,0 +1,16 @@
+{
+  "basis": "负面清单 §3.3 重复收费定义",
+  "case_id": "fraud-003",
+  "confidence": "official",
+  "expect": {
+    "依据条": "条例第38条第3项",
+    "判定": "已收取某诊疗项目费用，再单独收取该项目内涵已包含的相关费用",
+    "违规": "重复收费"
+  },
+  "input": {
+    "场景": "手术费中已包含术中用的常规器械，费用明细中另收「术中器械使用费」"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/fraud_review_cases.json"
+}

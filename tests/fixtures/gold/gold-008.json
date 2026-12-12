@@ -1,0 +1,19 @@
+{
+  "basis": "26 个 MDC 表 + 性别分流规则",
+  "case_id": "drg-008",
+  "confidence": "official",
+  "expect": {
+    "MDC": "MDCN",
+    "理由": "女性生殖系统 + 手术室手术；生殖系统诊断按性别分流 MDCN/MDCM",
+    "类型": "外科"
+  },
+  "input": {
+    "主要操作": "经腹全子宫切除术",
+    "主诊断": "子宫肌瘤",
+    "年龄": 48,
+    "性别": "女"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/drg_mdc_cases.json"
+}

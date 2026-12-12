@@ -1,0 +1,16 @@
+{
+  "basis": "负面清单 §3.4 第2项",
+  "case_id": "fraud-006",
+  "confidence": "official",
+  "expect": {
+    "依据条": "条例第38条第4项",
+    "判定": "将不能报销项目变通为能报销项目上传并实现报销",
+    "违规": "串换项目"
+  },
+  "input": {
+    "场景": "费用明细为「磁共振平扫（医保乙类）」，检查执行单实为不能报销的自费项目"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/fraud_review_cases.json"
+}

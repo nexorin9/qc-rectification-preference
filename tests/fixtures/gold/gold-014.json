@@ -1,0 +1,16 @@
+{
+  "basis": "负面清单 §3.3 超标准收费表现形式",
+  "case_id": "fraud-004",
+  "confidence": "official",
+  "expect": {
+    "依据条": "条例第38条第3项",
+    "判定": "按日计费项目收费数量大于实际住院天数",
+    "违规": "超标准收费"
+  },
+  "input": {
+    "场景": "按日计费的监护项目收费 12 天，实际住院 9 天"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/fraud_review_cases.json"
+}

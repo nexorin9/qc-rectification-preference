@@ -1,0 +1,16 @@
+{
+  "basis": "负面清单 §3.3 分解项目收费定义",
+  "case_id": "fraud-005",
+  "confidence": "official",
+  "expect": {
+    "依据条": "条例第38条第3项",
+    "判定": "将一个项目内涵、步骤分解为若干项目分别收费",
+    "违规": "分解项目收费"
+  },
+  "input": {
+    "场景": "某检查项目收费 300 元包含 A+B 两个步骤，机构将 A、B 拆开分别收费合计 420 元"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/fraud_review_cases.json"
+}

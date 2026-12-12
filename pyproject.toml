@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qcpreference"
+version = "0.1.0"
+description = "病历质控整改意见择优系统 —— 质控科批量起草整改意见、成对择优、逐条人工确认后回写质控系统"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "ChaosForge" }]
+keywords = ["病历质控", "整改意见", "偏好择优", "医院质控"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: X11 Applications :: Qt",
+]
+
+dependencies = [
+    "PySide6>=6.11",
+    "httpx>=0.28",
+    "openpyxl>=3.1",
+    "jieba>=0.42",
+    "rapidfuzz>=3.14",
+    "pydantic>=2.13",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "pytest-qt>=4.5"]
+
+[project.scripts]
+qcpreference = "qcpreference.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+qcpreference = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]

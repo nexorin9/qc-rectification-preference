@@ -1,0 +1,17 @@
+{
+  "basis": "CHS-DRG MDC 性别分流规则 + 编码业务校验三层 §5-3",
+  "case_id": "qc-007",
+  "confidence": "official",
+  "expect": {
+    "原因": "生殖系统诊断按性别分流，男性出现女性专属诊断不符",
+    "校验": "诊断与性别匹配",
+    "通过": false
+  },
+  "input": {
+    "患者性别": "男",
+    "诊断": "子宫肌瘤"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/settlement_qc_cases.json"
+}

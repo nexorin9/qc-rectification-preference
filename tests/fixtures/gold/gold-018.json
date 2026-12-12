@@ -1,0 +1,16 @@
+{
+  "basis": "负面清单 §06 超目录限定支付范围 + 智能审核规则 §4-2",
+  "case_id": "fraud-008",
+  "confidence": "official",
+  "expect": {
+    "依据条": "条例第38条第6项",
+    "判定": "违反限定适应症（条件）用药",
+    "违规": "超目录限定支付范围用药"
+  },
+  "input": {
+    "场景": "某药品目录备注「限二线治疗用药」，患者未经一线治疗直接使用该药并医保结算"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/fraud_review_cases.json"
+}

@@ -1,0 +1,17 @@
+{
+  "basis": "先期分组：严重创伤 → MDCZ",
+  "case_id": "drg-007",
+  "confidence": "official",
+  "expect": {
+    "MDC": "MDCZ",
+    "理由": "多发严重创伤先期分组",
+    "类型": "先期分组"
+  },
+  "input": {
+    "主要操作": "剖腹探查",
+    "主诊断": "多发性创伤（多发骨折+腹腔出血）"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/drg_mdc_cases.json"
+}

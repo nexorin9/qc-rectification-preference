@@ -1,0 +1,18 @@
+{
+  "basis": "26 个 MDC 表；ADRG 按治疗方式分外科/操作/内科三类",
+  "case_id": "drg-001",
+  "confidence": "official",
+  "expect": {
+    "MDC": "MDCG",
+    "理由": "消化系统疾病 + 手术室手术",
+    "类型": "外科"
+  },
+  "input": {
+    "主要操作": "腹腔镜下阑尾切除术",
+    "主诊断": "急性阑尾炎",
+    "年龄": 34
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/drg_mdc_cases.json"
+}

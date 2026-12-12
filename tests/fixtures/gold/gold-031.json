@@ -1,0 +1,17 @@
+{
+  "basis": "结算清单质控硬校验 §4（宁德 DIP 质控通知，通用条目）",
+  "case_id": "qc-001",
+  "confidence": "official",
+  "expect": {
+    "原因": "主诊断有且只有一个，否则校验不通过",
+    "校验": "主诊断唯一性",
+    "通过": false
+  },
+  "input": {
+    "主要诊断": "空",
+    "出院诊断数": 2
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/settlement_qc_cases.json"
+}

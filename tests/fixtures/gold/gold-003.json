@@ -1,0 +1,18 @@
+{
+  "basis": "先期分组：器官移植 → MDCA",
+  "case_id": "drg-003",
+  "confidence": "official",
+  "expect": {
+    "MDC": "MDCA",
+    "理由": "器官移植直接先进期分组，不按主诊断进循环 MDCF",
+    "类型": "先期分组"
+  },
+  "input": {
+    "主要操作": "心脏移植",
+    "主诊断": "先天性心脏病",
+    "年龄": 12
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/drg_mdc_cases.json"
+}

@@ -1,0 +1,18 @@
+{
+  "basis": "结算清单质控硬校验 §4",
+  "case_id": "qc-002",
+  "confidence": "official",
+  "expect": {
+    "原因": "手术操作不为空时主手术操作有且只有一个",
+    "校验": "主手术操作唯一性",
+    "通过": false
+  },
+  "input": {
+    "主要手术操作": "空",
+    "主要诊断": "急性阑尾炎",
+    "手术操作数": 3
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/settlement_qc_cases.json"
+}

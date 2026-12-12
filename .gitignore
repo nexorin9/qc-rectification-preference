@@ -1,0 +1,53 @@
+# ---- 凭据与本地环境（严禁入库）----
+.env
+.env.local
+*.env.local
+
+# ---- 虚拟环境 ----
+venv/
+.venv/
+env/
+
+# ---- 构建与依赖产物 ----
+node_modules/
+target/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+*.egg-info/
+*.egg
+wheels/
+
+# ---- 运行时数据与日志 ----
+data/
+logs/
+out/
+tmp/
+temp/
+.cache/
+*.log
+*.tmp
+*.temp
+
+# ---- Python 缓存与工具缓存 ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- 编辑器与系统 ----
+.idea/
+.vscode/
+.DS_Store
+
+# ---- round 元数据（不属于产品）----
+score.json
+
+# 说明：README 关注区块使用的公众号配图属于产品素材，**不在排除项内**。

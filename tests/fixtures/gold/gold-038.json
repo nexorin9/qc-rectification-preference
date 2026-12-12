@@ -1,0 +1,18 @@
+{
+  "basis": "填报硬规则 §3（门诊慢特病患者无需填报住院诊疗信息，住院患者无需填报门诊慢特病诊疗信息）",
+  "case_id": "qc-008",
+  "confidence": "official",
+  "expect": {
+    "原因": "日间手术走住院分区；门诊慢特病患者无需填报住院诊疗信息，反之亦然",
+    "校验": "分区互斥",
+    "通过": true
+  },
+  "input": {
+    "住院医疗类型": "2（日间手术）",
+    "住院诊疗信息": "空",
+    "门诊慢特病诊疗信息": "已填"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/settlement_qc_cases.json"
+}

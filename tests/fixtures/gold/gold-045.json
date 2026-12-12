@@ -1,0 +1,15 @@
+{
+  "basis": "spec.md §5 closure_dimensions",
+  "case_id": "state-illegal-pending_draft-awaiting_confirm",
+  "confidence": "official",
+  "expect": {
+    "legal": false
+  },
+  "input": {
+    "from": "pending_draft",
+    "to": "awaiting_confirm"
+  },
+  "kind": "product_negative",
+  "negative": true,
+  "source": "tests/fixtures/domain_rule_excerpt.md"
+}

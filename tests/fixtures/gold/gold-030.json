@@ -1,0 +1,18 @@
+{
+  "basis": "特殊药品处方量限 §3",
+  "case_id": "rx-010",
+  "confidence": "official",
+  "expect": {
+    "拦截": false,
+    "规则": "住院患者麻醉药品逐日开具为1日常用量，合规"
+  },
+  "input": {
+    "处方类型": "住院患者",
+    "开具方式": "逐日开具",
+    "开具量": "1日常用量",
+    "药品类别": "麻醉药品"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/prescription_review_cases.json"
+}

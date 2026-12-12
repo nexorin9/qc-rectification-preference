@@ -1,0 +1,19 @@
+{
+  "basis": "26 个 MDC 表；无手术入内科组",
+  "case_id": "drg-002",
+  "confidence": "official",
+  "expect": {
+    "MDC": "MDCE",
+    "理由": "呼吸系统 + 无手术操作",
+    "类型": "内科"
+  },
+  "input": {
+    "主要操作": null,
+    "主诊断": "社区获得性肺炎",
+    "呼吸机使用": "无",
+    "年龄": 45
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/drg_mdc_cases.json"
+}

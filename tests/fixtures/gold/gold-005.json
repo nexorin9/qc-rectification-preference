@@ -1,0 +1,19 @@
+{
+  "basis": "先期分组：年龄 <29 天 → MDCP",
+  "case_id": "drg-005",
+  "confidence": "official",
+  "expect": {
+    "MDC": "MDCP",
+    "理由": "年龄 < 29 天先期分组至新生儿组",
+    "类型": "先期分组"
+  },
+  "input": {
+    "主诊断": "新生儿肺炎",
+    "出生": 12,
+    "年龄": 0,
+    "年龄单位": "天"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/drg_mdc_cases.json"
+}

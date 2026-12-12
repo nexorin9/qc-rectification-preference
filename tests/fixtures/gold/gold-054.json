@@ -1,0 +1,14 @@
+{
+  "basis": "spec.md §5 closure_dimensions",
+  "case_id": "phi-clean-3",
+  "confidence": "official",
+  "expect": {
+    "contains_phi": false
+  },
+  "input": {
+    "text": "缺什么：出院记录缺项。怎么改：补充诊疗经过。限期：本周。"
+  },
+  "kind": "product_negative",
+  "negative": true,
+  "source": "tests/fixtures/domain_rule_excerpt.md"
+}

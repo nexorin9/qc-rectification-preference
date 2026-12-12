@@ -1,0 +1,18 @@
+{
+  "basis": "适宜性审核七项 §1-3；此案例演示「系统筛出转人工」流程",
+  "case_id": "rx-008",
+  "confidence": "regional",
+  "expect": {
+    "拦截": true,
+    "规则": "适宜性审核第2项：处方用药与临床诊断的相符性存疑须人工复核（硝酸甘油适应症为心绞痛，若以降压为目的属不相符）"
+  },
+  "input": {
+    "临床诊断": "高血压",
+    "医师权限": "普通处方权",
+    "处方药品": "硝酸甘油片含服（用于降压）",
+    "年龄": 65
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/prescription_review_cases.json"
+}

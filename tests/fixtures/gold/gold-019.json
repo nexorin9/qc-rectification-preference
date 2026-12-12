@@ -1,0 +1,16 @@
+{
+  "basis": "智能审核规则 §4-3",
+  "case_id": "fraud-009",
+  "confidence": "official",
+  "expect": {
+    "依据条": "条例第38条第6项",
+    "判定": "限定医院类型级别不符",
+    "违规": "超目录限定支付范围"
+  },
+  "input": {
+    "场景": "某康复项目目录备注限「二级及以上医疗机构」，一一级医院上传该项目并医保结算"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/fraud_review_cases.json"
+}

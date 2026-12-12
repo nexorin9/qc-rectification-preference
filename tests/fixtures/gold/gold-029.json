@@ -1,0 +1,17 @@
+{
+  "basis": "处方管理办法 §45（处方审核规范 §3 尾段）",
+  "case_id": "rx-009",
+  "confidence": "official",
+  "expect": {
+    "拦截": true,
+    "规则": "超常处方3次以上且无正当理由应提出警告并限制处方权"
+  },
+  "input": {
+    "医师": "张三",
+    "正当理由": "无",
+    "超常处方次数": 4
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/prescription_review_cases.json"
+}

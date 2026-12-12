@@ -1,0 +1,16 @@
+{
+  "basis": "负面清单 §3.1 第1项（以转科形式重新办理出入院手续的才视为分解住院）",
+  "case_id": "fraud-002",
+  "confidence": "official",
+  "expect": {
+    "依据条": null,
+    "判定": "正常转科，不构成分解住院（重新办理出入院的转科才构成）",
+    "违规": null
+  },
+  "input": {
+    "场景": "患者转科治疗，科室从普外科转骨科，未重新办理出入院"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/fraud_review_cases.json"
+}

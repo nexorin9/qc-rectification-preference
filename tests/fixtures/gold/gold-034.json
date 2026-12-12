@@ -1,0 +1,19 @@
+{
+  "basis": "智能审核规则条目 §4-6（负面清单）",
+  "case_id": "qc-004",
+  "confidence": "official",
+  "expect": {
+    "原因": "费用发生日期超出住院日期范围",
+    "校验": "费用日期在住院期间",
+    "通过": false
+  },
+  "input": {
+    "主要诊断": "社区获得性肺炎",
+    "入院时间": "2026-03-01",
+    "出院时间": "2026-03-10",
+    "某费用明细日期": "2026-03-15"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/settlement_qc_cases.json"
+}

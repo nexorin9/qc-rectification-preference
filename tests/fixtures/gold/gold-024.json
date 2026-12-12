@@ -1,0 +1,16 @@
+{
+  "basis": "适宜性审核七项 §1-3",
+  "case_id": "rx-004",
+  "confidence": "official",
+  "expect": {
+    "拦截": true,
+    "规则": "适宜性审核第1项：规定必须做皮试的药品，未注明过敏试验及结果判定"
+  },
+  "input": {
+    "皮试结果": "未注明",
+    "药品": "青霉素类注射剂"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/prescription_review_cases.json"
+}

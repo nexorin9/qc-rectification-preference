@@ -1,0 +1,16 @@
+{
+  "basis": "审核三层次 §1-2",
+  "case_id": "rx-003",
+  "confidence": "official",
+  "expect": {
+    "拦截": true,
+    "规则": "规范性审核：用法用量表述须清楚，不得用「遵医嘱」含糊字句"
+  },
+  "input": {
+    "处方用法用量": "遵医嘱",
+    "药品": "阿莫西林胶囊"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/prescription_review_cases.json"
+}

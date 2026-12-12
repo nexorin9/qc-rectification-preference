@@ -1,0 +1,17 @@
+{
+  "basis": "特殊药品处方量限 §3",
+  "case_id": "rx-002",
+  "confidence": "official",
+  "expect": {
+    "拦截": false,
+    "规则": "癌症疼痛患者控缓释制剂不超过15日常用量，合规"
+  },
+  "input": {
+    "处方类型": "门诊癌症疼痛患者",
+    "开具量": "15日量",
+    "药品类别": "麻醉药品控缓释制剂"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/prescription_review_cases.json"
+}

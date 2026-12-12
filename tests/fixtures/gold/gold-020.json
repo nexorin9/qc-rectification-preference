@@ -1,0 +1,16 @@
+{
+  "basis": "负面清单 §3.2 挂床住院判定",
+  "case_id": "fraud-010",
+  "confidence": "official",
+  "expect": {
+    "依据条": "条例第38条第1项",
+    "判定": "住院期间不在院接受治疗/回家休养",
+    "违规": "挂床住院"
+  },
+  "input": {
+    "场景": "参保患者住院期间每日离院回家，夜不在此，仅输液时回院"
+  },
+  "kind": "domain",
+  "negative": false,
+  "source": "tests/fixtures/domain_cases/fraud_review_cases.json"
+}

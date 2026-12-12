@@ -1,0 +1,14 @@
+{
+  "basis": "spec.md §5 closure_dimensions",
+  "case_id": "phi-clean-1",
+  "confidence": "official",
+  "expect": {
+    "contains_phi": false
+  },
+  "input": {
+    "text": "缺什么：查房记录缺项。怎么改：补齐签名。限期：三个工作日内。"
+  },
+  "kind": "product_negative",
+  "negative": true,
+  "source": "tests/fixtures/domain_rule_excerpt.md"
+}

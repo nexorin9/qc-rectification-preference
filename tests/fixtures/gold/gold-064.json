@@ -1,0 +1,16 @@
+{
+  "basis": "spec.md §5 closure_dimensions",
+  "case_id": "clause-none-1",
+  "confidence": "official",
+  "expect": {
+    "matched": false,
+    "reason": "no_clause_matched"
+  },
+  "input": {
+    "defect_type": "无法匹配类型",
+    "rule_code": ""
+  },
+  "kind": "product_negative",
+  "negative": true,
+  "source": "tests/fixtures/domain_rule_excerpt.md"
+}
